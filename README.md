@@ -308,12 +308,3 @@ This is intentionally:
 Use it, modify it, improve it.
 
 ---
-
-If you'd like, I can also generate:
-
-- A version with SQLite instead of JSON
-- A packaged `pip install` CLI
-- A Makefile
-- A config system
-- A Docker version
-- A TUI version (like taskwarrior but LLM-powered)
